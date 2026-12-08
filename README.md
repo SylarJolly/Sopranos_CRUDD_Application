@@ -1,4 +1,4 @@
-# Sopranos CRUDD App
+# Sopranos CRUD App
 
 A full-stack CRUD application for characters from *The Sopranos*.
 
